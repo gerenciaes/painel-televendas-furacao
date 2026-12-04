@@ -1,28 +1,28 @@
-# Painel de Televendas — Furacão ES
+# Painel de Vendas — Furacão ES
 
-Aplicação web estática conectada ao Supabase.
+Painel público de consulta, sem tela de login. A Gerência ES prepara e publica a base consolidada.
 
-## Publicação
-O arquivo `index.html` é a aplicação. O repositório pode ser publicado pelo GitHub Pages (Settings → Pages → Deploy from branch → main → /root).
+## Endereços
+- Painel: https://gerenciaes.github.io/painel-televendas-furacao/
+- Importador da Gerência: https://gerenciaes.github.io/painel-televendas-furacao/importador.html
 
-## Preparação obrigatória do Supabase
-1. Abra o SQL Editor do projeto Supabase e execute `supabase/schema.sql`.
-2. Em Authentication → Users, convide/crie individualmente os seis vendedores e o usuário gestor.
-3. Insira os sete registros em `public.profiles`, usando os UUIDs reais de Authentication → Users:
-   - vendedores: 1183, 2613, 2638, 2721, 2987, 2999 com perfil `vendedor`;
-   - gerente: perfil `gestor`, código nulo.
-4. Habilite confirmação/recuperação de e-mail e configure a URL de redirecionamento de autenticação para o endereço publicado.
-5. Teste cada conta: vendedor só enxerga seus próprios registros; gestor enxerga a equipe toda e importa a base consolidada.
+## Atualizar a base (somente pela Gerência)
+1. Abra o Importador da Gerência no endereço acima.
+2. Informe o mês/período e selecione a planilha Excel ou CSV consolidada.
+3. A planilha deve conter uma linha por vendedor e, obrigatoriamente, as colunas **Vendedor** (código), **Meta** e **Realizado**. São aceitos também campos opcionais: Dias Úteis, Dias Trabalhados, Carteira/Clientes Ativos, Positivados, Contatos Ativos, Contatos Inativos, Reativados e Nome.
+4. Clique em **Gerar arquivo data.json**. O navegador baixará o arquivo.
+5. No GitHub, abra o repositório, selecione `data.json`, clique no lápis (Edit) ou use Add file → Upload files, substitua pelo arquivo recém-gerado e confirme em **Commit changes**.
+6. Aguarde a publicação do GitHub Pages e atualize o painel.
 
-## Importação
-A importação é exclusiva do gestor. A planilha deve conter uma linha por vendedor e colunas equivalentes a:
-- Vendedor (código), Meta, Realizado;
-- opcional: Dias Úteis, Dias Trabalhados, Carteira/Clientes Ativos, Positivados, Contatos Ativos, Contatos Inativos, Reativados.
-A coluna T de contato não é usada.
-A carga salva um snapshot por vendedor/data (upsert), não um histórico de vendas diárias. A coluna Realizado é tratada como faturamento consolidado do período informado.
+Códigos de vendedores reconhecidos: 1183, 2613, 2638, 2721, 2987 e 2999.
 
-## Segurança
-- O navegador usa somente a chave publicável (anon/publishable).
-- RLS limita leitura de vendedor ao próprio perfil e libera visão global ao gestor.
-- Somente gestor pode importar/alterar lançamentos e administrar perfis.
-- Nunca exponha a chave `service_role` no HTML.
+## Segurança e privacidade
+- O painel e o arquivo `data.json` são públicos: qualquer pessoa com acesso à internet pode consultar os dados publicados.
+- O importador apenas gera um arquivo no computador; não possui credenciais para gravar no GitHub ou no Supabase.
+- Somente quem tem acesso à conta/repositório GitHub pode substituir a base que aparece no painel.
+- Não há login de vendedor nem autenticação do Supabase no painel público.
+- Não inserir senhas, chaves administrativas ou dados pessoais desnecessários na planilha.
+
+## Observações
+- A primeira publicação foi preparada sem dados comerciais. O painel mostrará os indicadores após a Gerência publicar a primeira planilha.
+- A coluna T de contato não é utilizada.
