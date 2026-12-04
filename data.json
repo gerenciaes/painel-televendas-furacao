@@ -1,5 +1,170 @@
 {
-  "updated_at": null,
-  "period": "Aguardando primeira importação da Gerência",
-  "sellers": []
+  "updated_at": "2026-12-04T15:06:49.505Z",
+  "period": "Novembro de 2026",
+  "sellers": [
+    {
+      "code": "1183",
+      "name": "VI 1183",
+      "goal": 179980,
+      "revenue": 197765.37,
+      "business_days": 0,
+      "worked_days": 0,
+      "portfolio": 188,
+      "positivated": 131,
+      "active_contacts": 181,
+      "inactive_contacts": 7,
+      "reactivated": 0
+    },
+    {
+      "code": "2613",
+      "name": "VI 2613",
+      "goal": 170000,
+      "revenue": 184041.85000000003,
+      "business_days": 0,
+      "worked_days": 0,
+      "portfolio": 176,
+      "positivated": 127,
+      "active_contacts": 168,
+      "inactive_contacts": 8,
+      "reactivated": 0
+    },
+    {
+      "code": "2638",
+      "name": "VI 2638",
+      "goal": 156000,
+      "revenue": 148201.97,
+      "business_days": 0,
+      "worked_days": 0,
+      "portfolio": 235,
+      "positivated": 137,
+      "active_contacts": 207,
+      "inactive_contacts": 28,
+      "reactivated": 0
+    },
+    {
+      "code": "2721",
+      "name": "VI 2721",
+      "goal": 160000,
+      "revenue": 165849.20999999988,
+      "business_days": 0,
+      "worked_days": 0,
+      "portfolio": 215,
+      "positivated": 131,
+      "active_contacts": 205,
+      "inactive_contacts": 10,
+      "reactivated": 0
+    },
+    {
+      "code": "2987",
+      "name": "VI 2987",
+      "goal": 80000,
+      "revenue": 100953.54999999997,
+      "business_days": 0,
+      "worked_days": 0,
+      "portfolio": 443,
+      "positivated": 122,
+      "active_contacts": 257,
+      "inactive_contacts": 185,
+      "reactivated": 0
+    },
+    {
+      "code": "2999",
+      "name": "VI 2999",
+      "goal": 56000,
+      "revenue": 65139.61999999999,
+      "business_days": 0,
+      "worked_days": 0,
+      "portfolio": 403,
+      "positivated": 99,
+      "active_contacts": 198,
+      "inactive_contacts": 205,
+      "reactivated": 0
+    }
+  ],
+  "history": [
+    {
+      "period": "Novembro de 2026",
+      "updated_at": "2026-12-04T15:06:49.496Z",
+      "sellers": [
+        {
+          "code": "1183",
+          "name": "VI 1183",
+          "goal": 179980,
+          "revenue": 197765.37,
+          "business_days": 0,
+          "worked_days": 0,
+          "portfolio": 188,
+          "positivated": 131,
+          "active_contacts": 181,
+          "inactive_contacts": 7,
+          "reactivated": 0
+        },
+        {
+          "code": "2613",
+          "name": "VI 2613",
+          "goal": 170000,
+          "revenue": 184041.85000000003,
+          "business_days": 0,
+          "worked_days": 0,
+          "portfolio": 176,
+          "positivated": 127,
+          "active_contacts": 168,
+          "inactive_contacts": 8,
+          "reactivated": 0
+        },
+        {
+          "code": "2638",
+          "name": "VI 2638",
+          "goal": 156000,
+          "revenue": 148201.97,
+          "business_days": 0,
+          "worked_days": 0,
+          "portfolio": 235,
+          "positivated": 137,
+          "active_contacts": 207,
+          "inactive_contacts": 28,
+          "reactivated": 0
+        },
+        {
+          "code": "2721",
+          "name": "VI 2721",
+          "goal": 160000,
+          "revenue": 165849.20999999988,
+          "business_days": 0,
+          "worked_days": 0,
+          "portfolio": 215,
+          "positivated": 131,
+          "active_contacts": 205,
+          "inactive_contacts": 10,
+          "reactivated": 0
+        },
+        {
+          "code": "2987",
+          "name": "VI 2987",
+          "goal": 80000,
+          "revenue": 100953.54999999997,
+          "business_days": 0,
+          "worked_days": 0,
+          "portfolio": 443,
+          "positivated": 122,
+          "active_contacts": 257,
+          "inactive_contacts": 185,
+          "reactivated": 0
+        },
+        {
+          "code": "2999",
+          "name": "VI 2999",
+          "goal": 56000,
+          "revenue": 65139.61999999999,
+          "business_days": 0,
+          "worked_days": 0,
+          "portfolio": 403,
+          "positivated": 99,
+          "active_contacts": 198,
+          "inactive_contacts": 205,
+          "reactivated": 0
+        }
+      ]
+    }
+  ]
 }
