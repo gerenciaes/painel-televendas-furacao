@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T19:03:07.933Z",
+  "updated_at": "2026-12-11T19:22:32.643Z",
   "period": "Dezembro de 2026",
   "business_days": 20,
   "worked_days": 8,
@@ -15,7 +15,7 @@
       "positivated": 102,
       "active_contacts": 183,
       "inactive_contacts": 6,
-      "reactivated": 0
+      "reactivated": 3
     },
     {
       "code": "2613",
@@ -28,7 +28,7 @@
       "positivated": 94,
       "active_contacts": 168,
       "inactive_contacts": 9,
-      "reactivated": 0
+      "reactivated": 3
     },
     {
       "code": "2638",
@@ -54,7 +54,7 @@
       "positivated": 100,
       "active_contacts": 206,
       "inactive_contacts": 11,
-      "reactivated": 0
+      "reactivated": 2
     },
     {
       "code": "2987",
@@ -67,7 +67,7 @@
       "positivated": 85,
       "active_contacts": 265,
       "inactive_contacts": 182,
-      "reactivated": 0
+      "reactivated": 12
     },
     {
       "code": "2999",
@@ -80,7 +80,7 @@
       "positivated": 65,
       "active_contacts": 201,
       "inactive_contacts": 204,
-      "reactivated": 0
+      "reactivated": 11
     }
   ],
   "history": [
@@ -170,7 +170,7 @@
     },
     {
       "period": "Dezembro de 2026",
-      "updated_at": "2026-12-11T19:03:07.931Z",
+      "updated_at": "2026-12-11T19:22:32.641Z",
       "business_days": 20,
       "worked_days": 8,
       "sellers": [
@@ -185,7 +185,7 @@
           "positivated": 102,
           "active_contacts": 183,
           "inactive_contacts": 6,
-          "reactivated": 0
+          "reactivated": 3
         },
         {
           "code": "2613",
@@ -198,7 +198,7 @@
           "positivated": 94,
           "active_contacts": 168,
           "inactive_contacts": 9,
-          "reactivated": 0
+          "reactivated": 3
         },
         {
           "code": "2638",
@@ -224,7 +224,7 @@
           "positivated": 100,
           "active_contacts": 206,
           "inactive_contacts": 11,
-          "reactivated": 0
+          "reactivated": 2
         },
         {
           "code": "2987",
@@ -237,7 +237,7 @@
           "positivated": 85,
           "active_contacts": 265,
           "inactive_contacts": 182,
-          "reactivated": 0
+          "reactivated": 12
         },
         {
           "code": "2999",
@@ -250,7 +250,7 @@
           "positivated": 65,
           "active_contacts": 201,
           "inactive_contacts": 204,
-          "reactivated": 0
+          "reactivated": 11
         }
       ]
     }
