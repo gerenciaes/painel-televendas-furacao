@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T18:47:05.212Z",
+  "updated_at": "2026-12-11T19:03:07.933Z",
   "period": "Dezembro de 2026",
   "business_days": 20,
   "worked_days": 8,
@@ -72,7 +72,7 @@
     {
       "code": "2999",
       "name": "VI 2999",
-      "goal": 5600000,
+      "goal": 56000,
       "revenue": 27831.20999999999,
       "business_days": 20,
       "worked_days": 8,
@@ -170,7 +170,7 @@
     },
     {
       "period": "Dezembro de 2026",
-      "updated_at": "2026-12-11T18:47:05.210Z",
+      "updated_at": "2026-12-11T19:03:07.931Z",
       "business_days": 20,
       "worked_days": 8,
       "sellers": [
@@ -242,7 +242,7 @@
         {
           "code": "2999",
           "name": "VI 2999",
-          "goal": 5600000,
+          "goal": 56000,
           "revenue": 27831.20999999999,
           "business_days": 20,
           "worked_days": 8,
